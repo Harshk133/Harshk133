@@ -2,13 +2,11 @@ name: Contribution snake
 
 # Redraws the contribution snake every day in the profile's colours:
 # an amber snake (the person) eating blue cells (the measured work).
+# Run by hand only for now: Actions is paused on this account. To redraw
+# the snake daily again, add back a schedule (cron: "0 0 * * *") and point
+# the README at the output branch's snake-dark.svg and snake-light.svg.
 on:
-  schedule:
-    - cron: "0 0 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 jobs:
   generate:

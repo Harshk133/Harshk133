@@ -1,5 +1,7 @@
+<img width="837" height="142" alt="heatmap-logo" src="https://github.com/user-attachments/assets/2d237519-2176-450a-8462-04a1d946d337" />
+
 <a href="https://github.com/Harshk133">
-  <img src="./assets/header.svg" alt="Harsh Kale, programmer, YouTuber and chess player. His portrait is drawn as a dither, with a lens that drifts across it and shows the photograph." width="100%" />
+  <img src="./assets/header.svg" alt="Harsh Kale, programmer, YouTuber and chess player. His portrait is drawn in dots as an ordered dither." width="100%" />
 </a>
 
 I'm a programmer who likes learning new technologies by building with them. These days that means AI tools for developers, open source work on Google's Agent Development Kit, and running workshops for other students at GDG On Campus.
@@ -53,11 +55,7 @@ I'm a programmer who likes learning new technologies by building with them. Thes
 
 ### The record
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshk133/Harshk133/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshk133/Harshk133/output/snake-light.svg" />
-  <img alt="My contribution graph, eaten by a snake. It is redrawn every day." src="https://raw.githubusercontent.com/Harshk133/Harshk133/output/snake-dark.svg" width="100%" />
-</picture>
+<img src="./github-user-contribution.svg" alt="My contribution graph, eaten by a snake" width="100%" />
 
 <img src="https://streak-stats.demolab.com/?user=Harshk133&background=0D1013&border=2D3135&stroke=2D3135&ring=F7B83D&fire=F7B83D&currStreakNum=ECEFF2&sideNums=ECEFF2&currStreakLabel=F7B83D&sideLabels=C3C8CC&dates=9DA2A8&border_radius=10" alt="GitHub contribution streak" width="495" />
 
