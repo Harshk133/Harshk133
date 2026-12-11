@@ -1,0 +1,34 @@
+name: Contribution snake
+
+# Redraws the contribution snake every day in the profile's colours:
+# an amber snake (the person) eating blue cells (the measured work).
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Draw the snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#f7b83d&color_dots=#15191c,#142e43,#1f4a6b,#3a77a8,#6ebcfc
+            dist/snake-light.svg?color_snake=#9e5300&color_dots=#eceae6,#cfe0f0,#8fb9e0,#4a86c4,#1f5a9a
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
