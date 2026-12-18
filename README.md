@@ -10,7 +10,7 @@ I'm a programmer who likes learning new technologies by building with them. Thes
 
 - **Learning:** Three.js, Babylon.js, ml5.js, p5.js, Blender, Mugbit
 - **Working on:** a college website, client projects, library development, side projects
-- **Looking for help with:** game development, Blender, Three.js
+- **Looking for help with:** game development, Blender, Three.js, Godot
 - **Ask me about:** the MERN stack, programming languages, AI and ML, deployment, scripting
 
 ### Selected work
