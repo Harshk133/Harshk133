@@ -1,10 +1,17 @@
-<img width="837" height="142" alt="heatmap-logo" src="https://github.com/user-attachments/assets/2d237519-2176-450a-8462-04a1d946d337" />
-
-<a href="https://github.com/Harshk133">
-  <img src="./assets/header.svg" alt="Harsh Kale, programmer, YouTuber and chess player. His portrait is drawn in dots as an ordered dither." width="100%" />
-</a>
+<a href="https://github.com/Harshk133"><picture><source media="(max-width: 600px)" srcset="./assets/hero-m.svg" /><img src="./assets/hero.svg" alt="Harsh Kale, programmer, YouTuber and chess player. His portrait is drawn in dots, with code scrolling in his sunglasses." width="100%" /></picture></a>
 
 I'm a programmer who likes learning new technologies by building with them. These days that means AI tools for developers, open source work on Google's Agent Development Kit, and running workshops for other students at GDG On Campus.
+
+### Selected work
+
+<a href="https://marketplace.visualstudio.com/items?itemName=HarshKale.code-podcast"><picture><source media="(max-width: 600px)" srcset="./assets/podcast-m.svg" /><img src="./assets/podcast.svg" alt="Code To Podcast: a VS Code extension that turns source code into a podcast-style conversation, scripted with Gemini" width="100%" /></picture></a>
+<a href="https://github.com/Harshk133/adk-connector"><picture><source media="(max-width: 600px)" srcset="./assets/connector-m.svg" /><img src="./assets/connector.svg" alt="Google ADK WhatsApp Connector: routes WhatsApp messages to Google ADK agents through webhooks, with session state" width="100%" /></picture></a>
+<a href="https://github.com/Harshk133/CodeCare"><picture><source media="(max-width: 600px)" srcset="./assets/swasthya-m.svg" /><img src="./assets/swasthya.svg" alt="SwasthyaAI: a multilingual health assistant built on React, FastAPI, Gemini and RAG" width="100%" /></picture></a>
+<a href="https://como-agents.vercel.app/"><picture><source media="(max-width: 600px)" srcset="./assets/browser-m.svg" /><img src="./assets/browser.svg" alt="Browser Agent Lab: a place to build, run and watch AI browser agents over remote sessions and VNC" width="100%" /></picture></a>
+<a href="https://github.com/Harshk133/dino-game-with-nimble"><picture><source media="(max-width: 600px)" srcset="./assets/dino-m.svg" /><img src="./assets/dino.svg" alt="Chrome Dino AI Agent: asks small local models to play the Dino game from what computer vision sees" width="100%" /></picture></a>
+
+**Try them live:** [Code To Podcast](https://marketplace.visualstudio.com/items?itemName=HarshKale.code-podcast), [ADK Connector](https://adk-connector.vercel.app/), [SwasthyaAI](https://codecare-wla1.onrender.com/), [Browser Agent Lab](https://como-agents.vercel.app/)<br />
+**Read the source:** [ADK Connector](https://github.com/Harshk133/adk-connector), [SwasthyaAI](https://github.com/Harshk133/CodeCare), [Chrome Dino AI Agent](https://github.com/Harshk133/dino-game-with-nimble)
 
 ### Right now
 
@@ -13,51 +20,23 @@ I'm a programmer who likes learning new technologies by building with them. Thes
 - **Looking for help with:** game development, Blender, Three.js, Godot
 - **Ask me about:** the MERN stack, programming languages, AI and ML, deployment, scripting
 
-### Selected work
-
-| Project | What it does | Links |
-| --- | --- | --- |
-| **Code To Podcast** | A VS Code extension that turns source code into a podcast-style conversation, scripted with Gemini | [Marketplace](https://marketplace.visualstudio.com/items?itemName=HarshKale.code-podcast) |
-| **Google ADK WhatsApp Connector** | Routes WhatsApp messages to Google ADK agents through webhooks, with session state | [Source](https://github.com/Harshk133/adk-connector), [site](https://adk-connector.vercel.app/) |
-| **SwasthyaAI** | A multilingual health assistant built on React, FastAPI, Gemini and RAG | [Source](https://github.com/Harshk133/CodeCare), [site](https://codecare-wla1.onrender.com/) |
-| **Browser Agent Lab** | A place to build, run and watch AI browser agents over remote sessions and VNC | [Site](https://como-agents.vercel.app/) |
-| **Chrome Dino AI Agent** | Asks small local models to play the Dino game from what computer vision sees | [Source](https://github.com/Harshk133/dino-game-with-nimble) |
-
 ### Languages and tools
 
-<p>
-  <a href="https://isocpp.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" height="40" /></a>&nbsp;
-  <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="40" height="40" /></a>&nbsp;
-  <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40" /></a>&nbsp;
-  <a href="https://www.java.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40" /></a>&nbsp;
-  <a href="https://www.php.net/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" title="PHP" width="40" height="40" /></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40" /></a>
-</p>
-
-<p>
-  <a href="https://react.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" width="40" height="40" /></a>&nbsp;
-  <a href="https://angular.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular" title="Angular" width="40" height="40" /></a>&nbsp;
-  <a href="https://expressjs.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" title="Express" width="40" height="40" /></a>&nbsp;
-  <a href="https://www.djangoproject.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django" title="Django" width="40" height="40" /></a>&nbsp;
-  <a href="https://flask.palletsprojects.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" title="Flask" width="40" height="40" /></a>&nbsp;
-  <a href="https://jquery.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" alt="jQuery" title="jQuery" width="40" height="40" /></a>&nbsp;
-  <a href="https://lodash.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lodash/lodash-original.svg" alt="Lodash" title="Lodash" width="40" height="40" /></a>
-</p>
-
-<p>
-  <a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" title="Git" width="40" height="40" /></a>&nbsp;
-  <a href="https://www.docker.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40" /></a>&nbsp;
-  <a href="https://github.com/features/actions"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="40" height="40" /></a>&nbsp;
-  <a href="https://www.selenium.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" alt="Selenium" title="Selenium" width="40" height="40" /></a>&nbsp;
-  <a href="https://www.postgresql.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40" /></a>&nbsp;
-  <a href="https://www.mongodb.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="40" height="40" /></a>
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack-m.svg" />
+  <img src="./assets/stack.svg" alt="C++, C#, Python, Java, PHP, JavaScript, React, Angular, Express, Django, Flask, jQuery, Lodash, Git, Docker, GitHub Actions, Selenium, PostgreSQL, MongoDB" width="100%" />
+</picture>
 
 ### The record
 
-<img src="./github-user-contribution.svg" alt="My contribution graph, eaten by a snake" width="100%" />
+<picture>
+  <img src="./github-metrics.svg" alt="My contribution calendar for the past year as a 3D skyline, with streaks and daily averages" width="100%" />
+</picture>
 
-<img src="https://streak-stats.demolab.com/?user=Harshk133&background=0D1013&border=2D3135&stroke=2D3135&ring=F7B83D&fire=F7B83D&currStreakNum=ECEFF2&sideNums=ECEFF2&currStreakLabel=F7B83D&sideLabels=C3C8CC&dates=9DA2A8&border_radius=10" alt="GitHub contribution streak" width="495" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
+  <img src="./assets/snake-dark.svg" alt="My contribution graph, eaten by a snake" width="100%" />
+</picture>
 
 ### Get in touch
 
