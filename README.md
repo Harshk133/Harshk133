@@ -4,7 +4,7 @@
 
 <a href="https://github.com/Harshk133"><picture><source media="(max-width: 600px)" srcset="./assets/hero-m.svg" /><img src="./assets/hero.svg" alt="Harsh Kale, programmer, YouTuber and chess player. His portrait is drawn in dots, with code scrolling in his sunglasses." width="100%" /></picture></a>
 
-I'm a programmer who likes learning new technologies by building with them. These days that means AI tools for developers, open source work on Google's Agent Development Kit, and running workshops for other students at GDG On Campus!
+I'm a programmer who likes learning new technologies by building with them. These days that means AI tools for developers, open source work on Google's Agent Development Kit, and running workshops for other students at GDG On Campus
 
 ### Selected work
 
